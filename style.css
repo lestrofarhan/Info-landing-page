@@ -1,0 +1,192 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f0f0f0;
+}
+
+nav{
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mobile-screen-icons{
+    display: none;
+}
+
+nav>div{
+    width:90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+ul{
+    width: 80%;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+    
+}
+
+li{
+    position: relative;
+}
+
+li>a{
+    text-decoration: none;
+    
+    color: #333333;
+    font-weight: bold;
+    display: flex;
+    font-family: "Source Sans 3", sans-serif;
+    font-weight: 400;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    gap: 5px;
+}
+
+/* nav animations */
+
+nav ul li a {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Text animation */
+
+.nav-text {
+    position: relative;
+    height: 1.2em;
+    overflow: hidden;
+    display: inline-block;
+}
+
+.nav-text span {
+    display: block;
+    transition: transform 0.35s ease;
+    line-height: 1.2em;
+}
+
+/* Second text starts above */
+.nav-text span:last-child {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: translateY(-100%);
+}
+
+/* Hover effect */
+a:hover .nav-text span:first-child {
+    transform: translateY(100%);
+}
+
+a:hover .nav-text span:last-child {
+    transform: translateY(0);
+}
+
+/* color change */
+
+a:hover{
+    color: #186ADC;
+}
+svg{
+    transition: transform 0.35s ease;
+    
+}
+
+img, svg{
+    cursor: pointer;
+}
+a:hover svg{
+    cursor: pointer;
+    fill: #186ADC;
+    transform: rotateX(180deg);
+}
+
+
+/* dromp downs */
+.submenu {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    align-items: start;
+    justify-content: center;
+    position: absolute;
+    top: 180%;
+    left: 10%;
+    min-width: 16rem;
+    padding: 25px 20px;
+    border-radius: 7px;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, .2);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition:
+        opacity .3s ease,
+        transform .3s ease,
+        visibility .3s ease;
+}
+
+ul.extras{
+    top: 180%;
+    left: initial;
+    right: 0;
+}
+
+.extras .contact{
+    display: none;
+}
+
+li:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* respnsiveness */
+
+@media (max-width: 1400px) {
+   .extras .contact{
+        display: block;
+    }
+    .contact-nav{
+        display: none;
+    }
+}
+@media (max-width: 1200px) {
+   nav>div>ul{
+    display: none;
+   }
+   nav>div>.mobile-screen-icons{
+    display: block;
+   }
+}

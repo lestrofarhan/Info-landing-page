@@ -177,7 +177,7 @@ li:hover .submenu {
     position: fixed;
     top: 0;
     left: 0;
-    z-index: 80;
+    z-index: 81;
     color: white;
 }
 
@@ -337,7 +337,7 @@ li:hover .submenu {
     right: 0;
 }
 .hero-content{
-    width: 480px;
+    max-width: 480px;
     padding: 32px;
     border-radius: 10px;
     position: relative;
@@ -872,7 +872,7 @@ footer li svg{
         margin: 40px auto 20px 0px;
     }
     .hero-content{
-        width: 380px;
+        max-width: 380px;
     }
 
 }
@@ -883,4 +883,14 @@ footer li svg{
     .articles-category-grid{
         grid-template-columns: repeat(1, 1fr);
     }
+}
+
+@media (max-width: 500px) {
+    .hero-content{
+        max-width: 300px;
+    }
+        .hero-icon-btn {
+            flex-direction: column;
+        }
+
 }
